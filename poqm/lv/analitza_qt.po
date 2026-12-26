@@ -3,13 +3,14 @@
 #
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-02-16 03:26+0000\n"
-"PO-Revision-Date: 2025-09-24 12:01+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -53,7 +54,7 @@ msgstr "„, “"
 #: analitza/analyzer.cpp:615
 msgctxt "Error message, no proper condition found.|"
 msgid "Could not find a proper choice for a condition statement."
-msgstr "Neizdevās atrast pareizu izvēli nosacījuma izteikumam."
+msgstr "Neizdevās atrast pareizu izvēli nosacījuma priekšrakstam."
 
 #: analitza/analyzer.cpp:936
 msgctxt "QCoreApplication|"
@@ -68,18 +69,18 @@ msgstr "Apakšējā robeža ir lielāka nekā augšējā robeža"
 #: analitza/analyzer.cpp:963
 msgctxt "QCoreApplication|"
 msgid "Incorrect uplimit or downlimit."
-msgstr "Nekorekta augšējā vai apakšējā robeža."
+msgstr "Nepareiza augšējā vai apakšējā robeža."
 
 #: analitza/analyzer.cpp:1055 analitza/analyzer.cpp:1080
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Invalid type for parameter '%1'"
-msgstr "Nesaskaņots tips mainīgajam „%1“"
+msgstr "Nederīgs parametra „%1“ tips"
 
 #: analitza/analyzer.cpp:1880
 msgctxt "By a cycle i mean a variable that depends on itself|"
 msgid "Defined a variable cycle"
-msgstr "Definēts mainīgs cikls"
+msgstr "Definēts mainīgo cikls"
 
 #: analitza/analyzer.cpp:1922
 msgctxt "QCoreApplication|"
@@ -96,21 +97,21 @@ msgstr "Rezultāts nav skaitlis"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Invalid parameter count for '%1'"
-msgstr "Nederīgs „%1“parametru skaits"
+msgstr "Nederīgs „%1“ parametru skaits"
 
 #: analitza/commands/blockmatrixcommands.cpp:86
 #: analitza/commands/blockmatrixcommands.cpp:119
 #: analitza/commands/blockmatrixcommands.cpp:122
 msgctxt "QCoreApplication|"
 msgid "Blocks must have consistent size between each and other"
-msgstr "Starp blokiem jābūt konsekventam izmēram"
+msgstr "Blokiem jābūt savstarpēji saskaņota izmēra"
 
 #: analitza/commands/blockmatrixcommands.cpp:90
 #: analitza/commands/blockmatrixcommands.cpp:126
 #: analitza/commands/blockmatrixcommands.cpp:263
 msgctxt "QCoreApplication|"
 msgid "Do not want empty blocks"
-msgstr "Nevēlos tukšus blokus"
+msgstr "Tukši bloki nav atļauti"
 
 #: analitza/commands/blockmatrixcommands.cpp:93
 #: analitza/commands/blockmatrixcommands.cpp:130
@@ -130,7 +131,7 @@ msgstr "Bloku skaitam jābūt konsekventam"
 #: analitza/commands/matrixcommands.cpp:147
 msgctxt "QCoreApplication|"
 msgid "Do not want empty vectors/matrixrow elements"
-msgstr "Nevēlos tukšus vektorus/matricas rindu elementus"
+msgstr "Tukši vektori/matricas rindas elementi nav atļauti"
 
 #: analitza/commands/blockmatrixcommands.cpp:150
 #: analitza/commands/blockmatrixcommands.cpp:213
@@ -151,7 +152,7 @@ msgstr "Arguments „%1“ nav derīgs vai ir kļūdains"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Invalid parameter count for '%1'. Should have 1 parameter"
-msgstr "Nederīgs „%1 “parametru skaits. Jābūt vienam parametram."
+msgstr "Nederīgs „%1“ parametru skaits. Jābūt vienam parametram."
 
 #: analitza/commands/eigencommands.cpp:47
 #, qt-format
@@ -167,7 +168,7 @@ msgid ""
 "Invalid parameter type in matrix entry (%1,%2) for '%3', it must be a number "
 "value"
 msgstr ""
-"Nederīgs parametra tips „%3“ matricas ievadē  (%1,%2). Tam ir jābūt skaitlim"
+"Nederīgs parametra tips „%3“ matricas elementā (%1,%2). Tam jābūt skaitlim"
 
 #: analitza/commands/eigencommands.cpp:126
 #: analitza/commands/eigencommands.cpp:193
@@ -204,22 +205,22 @@ msgstr "Katram argumentam jābūt matricas rindas elementam"
 #: analitza/commands/matrixcommands.cpp:241
 msgctxt "QCoreApplication|"
 msgid "The nth diagonal index must be less than the row count"
-msgstr "Ntajam diagonāles indeksam jābūt mazākam par rindu skaitu"
+msgstr "N-tajam diagonāles indeksam jābūt mazākam par rindu skaitu"
 
 #: analitza/commands/matrixcommands.cpp:249
 msgctxt "QCoreApplication|"
 msgid "The nth diagonal index must be less than the column count"
-msgstr "Ntajam diagonāles indeksam ir jābūt mazākam par kolonnu skaitu"
+msgstr "N-tajam diagonāles indeksam ir jābūt mazākam par kolonnu skaitu"
 
 #: analitza/commands/matrixcommands.cpp:265
 msgctxt "QCoreApplication|"
 msgid "nth diagonal index must be integer number"
-msgstr "Ntajam diagonāles indeksam ir jābūt veselam skaitlim"
+msgstr "N-tajam diagonāles indeksam ir jābūt veselam skaitlim"
 
 #: analitza/commands/matrixcommands.cpp:269
 msgctxt "QCoreApplication|"
 msgid "nth diagonal index must be a positive integer number"
-msgstr "Ntajam diagonāles indeksam jābūt pozitīvam veselam skaitlim"
+msgstr "N-tajam diagonāles indeksam jābūt pozitīvam veselam skaitlim"
 
 #: analitza/commands/vectorcommands.cpp:62
 #, qt-format
@@ -236,7 +237,7 @@ msgstr "Vektora izmēram ir jābūt veselam skaitlim, kas lielāks par nulli"
 #: analitza/explexer.cpp:77
 msgctxt "QCoreApplication|"
 msgid "Unexpectedly arrived to the end of the input"
-msgstr "Negaidīti nonāca ievades beigās"
+msgstr "Negaidītas ievades beigas"
 
 #: analitza/explexer.cpp:111
 #, qt-format
@@ -266,7 +267,7 @@ msgstr "Trūkst „%1“ robežas"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Unexpected bounding for '%1'"
-msgstr "Negaidīts „%1“ robežas"
+msgstr "Negaidītas „%1“ robežas"
 
 #: analitza/expression.cpp:178
 #, qt-format
@@ -300,7 +301,7 @@ msgstr "Nevar būt divi parametri ar vienādu nosaukumu „%1“."
 msgctxt ""
 "this is an error message. otherwise is the else in a mathml condition|"
 msgid "The <em>otherwise</em> parameter should be the last one"
-msgstr "Parametram <em>savādāk</em> jābūt pēdējam"
+msgstr "Parametram <em>citādi</em> jābūt pēdējam"
 
 #: analitza/expression.cpp:267
 #, qt-format
@@ -321,18 +322,18 @@ msgstr "Var būt tikai ierobežoti mainīgie"
 #: analitza/expression.cpp:290 analitza/expression.cpp:495
 msgctxt "QCoreApplication|"
 msgid "Do not want empty matrixrow elements"
-msgstr "Nevēlos tukšus matricas rindu elementus"
+msgstr "Tukši matricas rindas elementi nav atļauti"
 
 #: analitza/expression.cpp:300
 msgctxt "QCoreApplication|"
 msgid "The matrix must contain only matrixrow elements"
-msgstr "Matricai ir jāsatur tikai matricu rindas elementus"
+msgstr "Matricai jāsatur tikai matricas rindas elementi"
 
 #: analitza/expression.cpp:419
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Error while parsing: %1"
-msgstr "Kļūda parsējot: %1"
+msgstr "Kļūda, parsējot: %1"
 
 #: analitza/expression.cpp:450
 #, qt-format
@@ -350,7 +351,7 @@ msgstr "Neizdevās kodificēt %1 vērtību."
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "The %1 operator cannot have child contexts."
-msgstr "%1 operatoram nevar būt bērna konteksti."
+msgstr "Operatoram %1 nevar būt pakārtotu kontekstu."
 
 #: analitza/expression.cpp:466
 #, qt-format
@@ -361,12 +362,12 @@ msgstr "„%1“ elements nav operators."
 #: analitza/expression.cpp:479
 msgctxt "QCoreApplication|"
 msgid "Do not want empty vectors"
-msgstr "Nevēlos tukšus vektorus"
+msgstr "Tukši vektori nav atļauti"
 
 #: analitza/expression.cpp:489
 msgctxt "QCoreApplication|"
 msgid "Do not want empty matrices"
-msgstr "Nevēlos tukšas matricas"
+msgstr "Tukšas matricas nav atļautas"
 
 #: analitza/expression.cpp:508
 #, qt-format
@@ -383,7 +384,7 @@ msgstr ", "
 #, qt-format
 msgctxt "error message|"
 msgid "Expected %1 instead of '%2'"
-msgstr "Gaidīts „%1“ nevis „%2“"
+msgstr "Gaidīts „%1“, nevis „%2“"
 
 #: analitza/expressionparser.cpp:298
 msgctxt "QCoreApplication|"
@@ -393,7 +394,7 @@ msgstr "Trūkst labās iekavas"
 #: analitza/expressionparser.cpp:300
 msgctxt "QCoreApplication|"
 msgid "Unbalanced right parenthesis"
-msgstr "Nesabalansētas labās iekavas"
+msgstr "Labajai iekavai nav pāra"
 
 #: analitza/expressionparser.cpp:303
 #, qt-format
@@ -428,19 +429,21 @@ msgstr "Neizdevās izsaukt „%1“"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Cannot reduce '%1' to '%2'. Invalid type of parameter '%3' for '%4'"
-msgstr "„%1“ nevar samazināt uz „%2“. Nederīgs parametra „%3“ tips priekš „%4“"
+msgstr ""
+"„%1“ nevar reducēt uz „%2“. Nederīgs parametra „%3“ tips funkcijai „%4“"
 
 #: analitza/expressiontypechecker.cpp:604
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Invalid parameter count for '%2'. Should have %1 parameters."
-msgstr "Nederīgs „%2 “ parametru skaits. Jābūt %1 parametriem."
+msgstr "Nederīgs „%2“ parametru skaits. Jābūt %1 parametriem."
 
 #: analitza/expressiontypechecker.cpp:616
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Cannot compare '%1' to '%2'. Invalid type of parameter '%3' for '%4'"
-msgstr "„%1“ nevar salīdzināt ar „%2“. Nederīgs parametra „%3“ tips „%4“"
+msgstr ""
+"„%1“ nevar salīdzināt ar „%2“. Nederīgs parametra „%3“ tips funkcijai „%4“"
 
 #: analitza/expressiontypechecker.cpp:654
 #, qt-format
@@ -452,18 +455,18 @@ msgstr "Neizdevās izsaukt „%1“"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Could not solve '%1'"
-msgstr "Neizdevās aprēķināt „%1“"
+msgstr "Neizdevās atrisināt „%1“"
 
 #: analitza/expressiontypechecker.cpp:695
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Incoherent type for the variable '%1'"
-msgstr "Neskaidrs mainīgā „%1“ tips"
+msgstr "Nesaskanīgs mainīgā „%1“ tips"
 
 #: analitza/expressiontypechecker.cpp:718
 msgctxt "QCoreApplication|"
 msgid "Could not determine the type for piecewise"
-msgstr "Neizdevās noteikta gabalu funkcijas tipu"
+msgstr "Neizdevās noteikt gabalu funkcijas tipu"
 
 #: analitza/expressiontypechecker.cpp:937
 msgctxt "QCoreApplication|"
@@ -502,7 +505,7 @@ msgstr "Nevar dalīt ar nulli."
 #: analitza/operations.cpp:72 analitza/operations.cpp:203
 msgctxt "QCoreApplication|"
 msgid "Cannot calculate the remainder on 0."
-msgstr "Nevar aprēķināt atlikumu nullei (0)."
+msgstr "Nevar aprēķināt atlikumu, dalot ar 0."
 
 #: analitza/operations.cpp:84 analitza/operations.cpp:213
 msgctxt "QCoreApplication|"
@@ -522,7 +525,7 @@ msgstr "Būla operācijas nav pieejamas kompleksiem skaitļiem"
 #: analitza/operations.cpp:276
 msgctxt "QCoreApplication|"
 msgid "Only square root implemented for complex numbers"
-msgstr "Vienīgā realizētā kvadrātsakne kompleksiem skaitļiem"
+msgstr "Kompleksiem skaitļiem ir realizēta tikai kvadrātsakne"
 
 #: analitza/operations.cpp:351 analitza/operations.cpp:463
 #, qt-format
@@ -546,7 +549,7 @@ msgstr "Nederīgs konteinera indekss"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Cannot operate '%1' on different sized vectors."
-msgstr "„%1“ nevar darboties uz dažāda izmēra vektoriem."
+msgstr "Darbību „%1“ nevar veikt ar dažāda izmēra vektoriem."
 
 #: analitza/operations.cpp:566
 msgctxt "QCoreApplication|"
@@ -598,7 +601,7 @@ msgid ""
 "Multiplication of two matrices is allowed provided that the number of "
 "columns of the first matrix equals the number of rows of the second matrix"
 msgstr ""
-"Divu matricu saskaitīšanas ir atļauta, ja  pirmās matricas kolonnu skaits ir "
+"Divu matricu reizināšana ir atļauta, ja pirmās matricas kolonnu skaits ir "
 "vienāds ar otrās matricas rindu skaitu"
 
 #: analitza/operations.cpp:766 analitza/operations.cpp:804
@@ -696,7 +699,7 @@ msgstr "Dalīšana"
 #: analitzagui/operatorsmodel.cpp:169
 msgctxt "QCoreApplication|"
 msgid "Subtraction. Will remove all values from the first one."
-msgstr "Atņemšana. Noņems visas vērtības no pirmās."
+msgstr "Atņemšana. No pirmās vērtības atņem visas pārējās."
 
 #: analitzagui/operatorsmodel.cpp:172
 msgctxt "QCoreApplication|"
@@ -736,7 +739,7 @@ msgstr "Funkcija kosinusa aprēķināšanai dotajam leņķim"
 #: analitzagui/operatorsmodel.cpp:193
 msgctxt "QCoreApplication|"
 msgid "Function to calculate the tangent of a given angle"
-msgstr "Funkcija tangensa aprēķināšanai dotajam leņķis"
+msgstr "Funkcija tangensa aprēķināšanai dotajam leņķim"
 
 #: analitzagui/operatorsmodel.cpp:196
 msgctxt "QCoreApplication|"
@@ -771,7 +774,7 @@ msgstr "Hiperboliskais tangenss"
 #: analitzagui/operatorsmodel.cpp:214
 msgctxt "QCoreApplication|"
 msgid "Hyperbolic secant"
-msgstr "Hiperboliskā sekanss"
+msgstr "Hiperboliskais sekanss"
 
 #: analitzagui/operatorsmodel.cpp:217
 msgctxt "QCoreApplication|"
@@ -886,7 +889,7 @@ msgstr "Absolūtā vērtība. abs(n)=|n|"
 #: analitzagui/operatorsmodel.cpp:286
 msgctxt "QCoreApplication|"
 msgid "Conjugate"
-msgstr "Saistīt"
+msgstr "Saistītais kompleksais skaitlis"
 
 #: analitzagui/operatorsmodel.cpp:289
 msgctxt "QCoreApplication|"
@@ -906,12 +909,12 @@ msgstr "Imaginārs"
 #: analitzagui/operatorsmodel.cpp:298
 msgctxt "QCoreApplication|"
 msgid "Floor value. floor(n)=⌊n⌋"
-msgstr "Minimālā robežvērtība. floor(n)=⌊n⌋"
+msgstr "Noapaļošana uz leju. floor(n)=⌊n⌋"
 
 #: analitzagui/operatorsmodel.cpp:301
 msgctxt "QCoreApplication|"
 msgid "Ceil value. ceil(n)=⌈n⌉"
-msgstr "Maksimālā robežvērtība. ceil(n)=⌈n⌉"
+msgstr "Noapaļošana uz augšu. ceil(n)=⌈n⌉"
 
 #: analitzagui/operatorsmodel.cpp:304
 msgctxt "QCoreApplication|"
@@ -1001,7 +1004,7 @@ msgstr "Sakne"
 #: analitzagui/operatorsmodel.cpp:355
 msgctxt "QCoreApplication|"
 msgid "Cardinal"
-msgstr "Pamata"
+msgstr "Kardinalitāte"
 
 #: analitzagui/operatorsmodel.cpp:358
 msgctxt "QCoreApplication|"
@@ -1021,12 +1024,12 @@ msgstr "Savieno vairākus viena un tā paša tipa elementus"
 #: analitzagui/operatorsmodel.cpp:367
 msgctxt "QCoreApplication|"
 msgid "Applies a function to every element in a list"
-msgstr "Pielieto funkciju katram saraksta elementam"
+msgstr "Lieto funkciju katram saraksta elementam"
 
 #: analitzagui/operatorsmodel.cpp:370
 msgctxt "QCoreApplication|"
 msgid "Removes all elements that don't fit a condition"
-msgstr "Izņem visus elementus, kas neatbilst nosacījumam"
+msgstr "Noņem visus elementus, kas neatbilst nosacījumam"
 
 #: analitzagui/operatorsmodel.cpp:373
 msgctxt "QCoreApplication|"
@@ -1098,7 +1101,7 @@ msgstr "Funkcija „%1“ nav atpazīta"
 #: analitzaplot/plotsmodel.cpp:79
 msgctxt "@title:column|"
 msgid "Plot"
-msgstr "Diagramma"
+msgstr "Grafiks"
 
 #: analitzaplot/plotter3d_es.cpp:534 declarative/graph2dmobile.cpp:141
 msgctxt "QObject|"
@@ -1196,12 +1199,12 @@ msgstr "Parametriskā virsma"
 #: analitzaplot/private/backends/polarcurve.cpp:37
 msgctxt "Function type|"
 msgid "Polar Curve r=F(p: Polar)"
-msgstr "Polārā līkne r=F(p: polāra)"
+msgstr "Polārā līkne r=F(p: polārā)"
 
 #: analitzaplot/private/backends/sphericalsurface.cpp:35
 msgctxt "Function type|"
 msgid "Spherical Surface Radial=F(t:Azimuth, p: Polar)"
-msgstr "Sfēriskas virsmas radiāls R=F(t:Azimuth, p: Polar)"
+msgstr "Sfēriska virsma R=F(t: azimuts, p: polārā)"
 
 #: analitzawidgets/expressionedit.cpp:295
 #, qt-format
@@ -1238,7 +1241,7 @@ msgstr "Izvēlētais skata lauks ir pārāk mazs"
 #, qt-format
 msgctxt "QCoreApplication|"
 msgid "Have %1 bounded variables needed, got %2"
-msgstr "Nepieciešamas %1 piesaistītas vērtības, ir %2"
+msgstr "Nepieciešami %1 ierobežoti mainīgie, ir %2"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"
@@ -1257,7 +1260,6 @@ msgstr "Nepieciešamas %1 piesaistītas vērtības, ir %2"
 #~ msgstr ", "
 
 #, fuzzy
-#~| msgid "Hyperbolic secant"
 #~ msgctxt "dictionary"
 #~ msgid "Hiperbola"
 #~ msgstr "Hiperboliskais sekants"
